@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nicon Group Redesign | Website Redesign MVP</title>
+
+    <meta name="description"
+          content="Proof-of-concept redesign demonstrating three independent but interconnected industrial service company websites.">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(135deg, #0b0d10, #1a2028);
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+        }
+
+        .container {
+            width: min(1100px, 100%);
+            text-align: center;
+        }
+
+        .tag {
+            color: #f4af12;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: .15em;
+            margin-bottom: 1rem;
+        }
+
+        h1 {
+            font-size: clamp(2.5rem, 6vw, 5rem);
+            line-height: .95;
+            margin-bottom: 1rem;
+        }
+
+        .subtitle {
+            max-width: 800px;
+            margin: 0 auto 3rem;
+            color: rgba(255,255,255,.85);
+            line-height: 1.7;
+            font-size: 1.1rem;
+        }
+
+        .site-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .card {
+            background: rgba(255,255,255,.06);
+            border: 1px solid rgba(255,255,255,.12);
+            border-radius: 12px;
+            padding: 2rem;
+            transition: .2s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            background: rgba(255,255,255,.1);
+        }
+
+        .card h2 {
+            margin-bottom: 1rem;
+            color: #f4af12;
+        }
+
+        .card p {
+            color: rgba(255,255,255,.8);
+            margin-bottom: 1.5rem;
+            line-height: 1.6;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #f4af12;
+            color: #111;
+            text-decoration: none;
+            padding: .9rem 1.3rem;
+            border-radius: 6px;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: .04em;
+        }
+
+        .footer {
+            margin-top: 3rem;
+            color: rgba(255,255,255,.6);
+            font-size: .9rem;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="tag">
+        Website Redesign MVP
+    </div>
+
+    <h1>Nicon Group Redesign</h1>
+
+    <p class="subtitle">
+        Proof-of-concept redesign demonstrating three independent but interconnected
+        industrial service company websites focused on responsive design,
+        accessibility planning, SEO strategy, and cross-company lead generation.
+    </p>
+
+    <div class="site-grid">
+
+        <div class="card">
+            <h2>Nicon Excavation</h2>
+            <p>
+                Excavation, grading, utilities, site preparation, and earthwork services.
+            </p>
+
+            <a class="btn" href="nicon.html">
+                Visit Site
+            </a>
+        </div>
+
+        <div class="card">
+            <h2>ATZ Construction Services</h2>
+            <p>
+                Modular buildings, temporary offices, jobsite services, and support facilities.
+            </p>
+
+            <a class="btn" href="atz.html">
+                Visit Site
+            </a>
+        </div>
+
+        <div class="card">
+            <h2>Space Movers</h2>
+            <p>
+                Specialized transportation of modular buildings, offices, labs, and oversized loads.
+            </p>
+
+            <a class="btn" href="space-movers.html">
+                Visit Site
+            </a>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        MVP demonstration project • Responsive Design • SEO Planning • ADA/WCAG Planning
+    </div>
+
+</div>
+
+</body>
+</html>
